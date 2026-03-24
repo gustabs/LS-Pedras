@@ -1,0 +1,775 @@
+﻿<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Luan Santos - Especialista em Acabamento</title>
+
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                        display: ['Space Grotesk', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif']
+                    },
+                    colors: {
+                        stone: {
+                            50: '#fafaf9', 100: '#f5f5f4', 200: '#e7e5e4', 300: '#d6d3d1',
+                            400: '#a8a29e', 500: '#78716c', 600: '#57534e', 700: '#44403c',
+                            800: '#292524', 900: '#1c1917',
+                        },
+                        'surface-light': '#EAEAE5',
+                    },
+                    animation: {
+                        'spin-slow': 'spin 8s linear infinite',
+                        'shimmer': 'shimmer 2s linear infinite',
+                        'marquee': 'marquee 30s linear infinite',
+                        'float': 'float 8s ease-in-out infinite'
+                    },
+                    keyframes: {
+                        shimmer: {
+                            from: { backgroundPosition: '0 0' },
+                            to: { backgroundPosition: '-200% 0' }
+                        },
+                        marquee: {
+                            '0%': { transform: 'translateX(0)' },
+                            '100%': { transform: 'translateX(-50%)' }
+                        },
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-15px)' }
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+
+<body class="antialiased min-h-screen selection:bg-stone-800 selection:text-white pb-20 relative bg-grid">
+
+    <div class="noise-layer"></div>
+
+    
+    <div
+        class="max-w-[1440px] mx-auto border-x border-stone-300 relative bg-[#EAEAE5]/90 shadow-2xl backdrop-blur-3xl min-h-screen">
+
+        
+        <div
+            class="absolute inset-0 pointer-events-none grid grid-cols-1 md:grid-cols-12 gap-0 z-0 h-full w-full opacity-30">
+            <div class="hidden md:block md:col-span-1 border-r border-stone-400 h-full"></div>
+            <div class="hidden md:block md:col-span-1 border-r border-stone-400 h-full"></div>
+            <div class="hidden md:block md:col-span-1 border-r border-stone-400 h-full"></div>
+            <div class="hidden md:block md:col-span-1 border-r border-stone-400 h-full"></div>
+            <div class="hidden md:block md:col-span-1 border-r border-stone-400 h-full"></div>
+            <div class="hidden md:block md:col-span-1 border-r border-stone-400 h-full"></div>
+            <div class="hidden md:block md:col-span-1 border-r border-stone-400 h-full"></div>
+            <div class="hidden md:block md:col-span-1 border-r border-stone-400 h-full"></div>
+            <div class="hidden md:block md:col-span-1 border-r border-stone-400 h-full"></div>
+            <div class="hidden md:block md:col-span-1 border-r border-stone-400 h-full"></div>
+            <div class="hidden md:block md:col-span-1 border-r border-stone-400 h-full"></div>
+        </div>
+
+        
+        <header
+            class="relative z-50 border-b border-stone-300 bg-white/40 backdrop-blur-xl sticky top-0 transition-transform duration-500 reveal-up">
+            <div class="flex justify-between items-center px-6 py-4">
+                <a href="#hero" class="flex items-center gap-2 group cursor-pointer inline-block">
+                    
+                    <div
+                        class="relative w-11 h-11 flex items-center justify-center border-2 border-stone-900 bg-transparent group-hover:bg-stone-900 transition-colors duration-500 shadow-sm overflow-hidden">
+                        <span
+                            class="font-display font-bold text-xl tracking-tighter text-stone-900 group-hover:text-white transition-colors duration-500">LS</span>
+                        
+                        <div
+                            class="absolute bottom-1 right-1 w-[4px] h-[4px] bg-stone-500 group-hover:bg-white group-hover:scale-150 transition-all duration-500">
+                        </div>
+                        <div
+                            class="absolute top-1 left-1 w-[4px] h-[4px] bg-stone-500 group-hover:bg-white group-hover:scale-150 transition-all duration-500">
+                        </div>
+                    </div>
+                    <span class="font-display font-medium tracking-tighter text-xl">Luan<span
+                            class="text-stone-500 font-light"> Santos</span></span>
+                </a>
+                <nav
+                    class="hidden md:flex items-center gap-8 text-xs font-mono uppercase tracking-widest text-stone-600">
+                    <a href="#hero" class="hover:text-stone-900 focus:text-stone-900 transition-colors">InÃƒÂ­cio</a>
+                    <a href="#sobre" class="hover:text-stone-900 focus:text-stone-900 transition-colors">Sobre NÃƒÂ³s</a>
+                    <a href="#especialidades"
+                        class="hover:text-stone-900 focus:text-stone-900 transition-colors">Especialidades</a>
+                    <a href="#galeria" class="hover:text-stone-900 focus:text-stone-900 transition-colors">Ambientes</a>
+                </nav>
+                <div class="flex items-center gap-4">
+                    <button
+                        class="md:hidden w-10 h-10 flex items-center justify-center border border-stone-300 rounded-full hover:bg-stone-50 transition-colors">
+                        <iconify-icon icon="solar:menu-dots-bold-duotone" class="text-xl"></iconify-icon>
+                    </button>
+                    <a href="#contato" class="btn-beam hidden md:flex inline-block">
+                        <span class="btn-beam-content text-xs font-mono uppercase tracking-widest px-6 py-2">
+                            Contato <iconify-icon icon="solar:arrow-right-linear" class="text-sm"></iconify-icon>
+                        </span>
+                    </a>
+                </div>
+            </div>
+        </header>
+
+        
+        <section id="hero"
+            class="relative z-10 min-h-screen flex items-center justify-center overflow-hidden border-b border-stone-300">
+
+            
+            <div class="absolute inset-0 z-0">
+                
+                <img src="https://images.unsplash.com/photo-1620626011761-996317b8d101?q=80&w=2000&auto=format&fit=crop"
+                    class="w-full h-full object-cover opacity-70 object-center" alt="Banheiro Elegante Porcelanato">
+                <div class="absolute inset-0 bg-gradient-to-b from-white/20 via-white/50 to-[#EAEAE5]"></div>
+                
+                <div
+                    class="absolute top-[20%] left-[20%] w-[500px] h-[500px] bg-gradient-to-tr from-stone-100 to-transparent rounded-full blur-[100px] animate-float opacity-50 mix-blend-overlay">
+                </div>
+                <div class="absolute bottom-[20%] right-[20%] w-[400px] h-[400px] bg-gradient-to-bl from-stone-100 to-transparent rounded-full blur-[80px] animate-float opacity-50 mix-blend-overlay"
+                    style="animation-delay: -3s;"></div>
+            </div>
+
+            <div class="relative z-10 text-center px-4 max-w-7xl mx-auto flex flex-col items-center">
+
+                
+                <div class="flex items-center justify-center gap-4 mb-8 reveal-up active">
+                    <span class="w-2 h-2 bg-stone-900 rounded-full animate-ping"></span>
+                    <span class="text-xs font-mono uppercase tracking-[0.3em] text-stone-500">By Luan Santos</span>
+                    <span class="w-12 h-[1px] bg-stone-300"></span>
+                </div>
+
+                
+                <h1
+                    class="text-6xl md:text-[10rem] leading-none font-display font-bold tracking-tighter mb-8 flex flex-col md:flex-row items-center justify-center text-clip-anim active">
+                    <span style="transition-delay: 0.1s">
+                        <span class="text-stone-900 mix-blend-darken inline-block">ALTO</span>
+                    </span>
+                    <span style="transition-delay: 0.3s">
+                        <span
+                            class="transparent-lettering hover:text-stone-900 transition-colors duration-500 cursor-default px-2 inline-block">PADRÃƒÆ’O.</span>
+                    </span>
+                </h1>
+
+                
+                <p class="text-lg md:text-xl text-stone-600 font-light max-w-2xl mx-auto mb-12 leading-relaxed reveal-up"
+                    style="transition-delay: 0.6s">
+                    Especialistas em assentamento de porcelanatos premium e pedras nobres. Transformando ambientes com
+                    precisÃƒÂ£o milimÃƒÂ©trica e excelÃƒÂªncia construtiva.
+                    <span class="text-stone-900 font-medium">O refinamento que a sua obra merece.</span>
+                </p>
+
+                
+                <div class="flex flex-col md:flex-row items-center justify-center gap-6 reveal-up"
+                    style="transition-delay: 0.8s">
+                    
+                    <button class="btn-beam group">
+                        <span class="btn-beam-content shadow-xl px-8 py-4">
+                            <span class="font-mono text-xs uppercase tracking-widest font-bold">Ver PortfÃƒÂ³lio</span>
+                            <iconify-icon icon="solar:arrow-right-linear"
+                                class="text-lg transition-transform group-hover:translate-x-1"></iconify-icon>
+                        </span>
+                    </button>
+
+                    
+                    <a href="#components"
+                        class="text-xs font-mono uppercase tracking-widest text-stone-700 hover:text-stone-900 transition-colors border-b border-stone-400 hover:border-stone-900 pb-1">
+                        Fazer OrÃƒÂ§amento
+                    </a>
+                </div>
+
+            </div>
+
+            
+            <div class="absolute bottom-12 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 animate-bounce reveal-up"
+                style="transition-delay: 1s">
+                <span class="text-[10px] font-mono text-stone-400 uppercase tracking-widest">Scroll</span>
+                <iconify-icon icon="solar:arrow-down-linear" class="text-stone-400"></iconify-icon>
+            </div>
+        </section>
+
+        
+        <section id="sobre"
+            class="relative z-10 min-h-[90vh] flex items-center overflow-hidden border-b border-stone-300 bg-white">
+
+            
+            <div class="absolute inset-0 z-0 bg-grid opacity-30"></div>
+
+            
+            <div
+                class="absolute top-[-10%] right-[-5%] w-[600px] h-[600px] bg-gradient-to-bl from-stone-100 to-transparent rounded-full blur-[100px] animate-float opacity-80 z-0 text-stone-900 pointer-events-none">
+            </div>
+            <div class="absolute bottom-[-10%] left-[-10%] w-[500px] h-[500px] bg-gradient-to-tr from-stone-100 to-transparent rounded-full blur-[80px] animate-float opacity-70 z-0 pointer-events-none"
+                style="animation-delay: -4s;"></div>
+
+            <div class="max-w-7xl mx-auto px-6 lg:px-12 relative z-10 py-24">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24 items-center">
+
+                    
+                    <div class="max-w-xl">
+                        
+                        <div class="flex items-center gap-4 mb-8 reveal-up">
+                            <span class="h-px w-10 bg-stone-900"></span>
+                            <span class="text-xs font-mono uppercase tracking-[0.2em] text-stone-900 font-bold">A Nossa
+                                EssÃƒÂªncia</span>
+                        </div>
+
+                        <h2
+                            class="text-5xl md:text-7xl font-display font-bold tracking-tighter leading-[0.9] mb-8 text-clip-anim active">
+                            <span>
+                                <span class="text-stone-900 inline-block">LideranÃƒÂ§a</span>
+                            </span><br />
+                            <span style="transition-delay: 0.1s">
+                                <span class="transparent-lettering cursor-default inline-block py-2">Em Cada
+                                    Detalhe.</span>
+                            </span>
+                        </h2>
+
+                        <div class="space-y-6 reveal-up" style="transition-delay: 0.3s">
+                            <p class="text-lg md:text-xl text-stone-600 font-light leading-relaxed">
+                                Sou <strong class="text-stone-900 font-medium">Luan
+                                    Santos</strong>, profissional autÃƒÂ´nomo focado na excelÃƒÂªncia mÃƒÂ¡xima do meu ofÃƒÂ­cio.
+                                Nasci com a missÃƒÂ£o de elevar o padrÃƒÂ£o do
+                                assentamento na construÃƒÂ§ÃƒÂ£o civil e design arquitetÃƒÂ´nico.
+                            </p>
+                            <p class="text-stone-500 leading-relaxed font-light">
+                                NÃƒÂ£o se trata apenas de colocar um piso, trata-se de <strong
+                                    class="text-stone-900 font-medium">transformar ambientes</strong>. Executo sozinho
+                                todos os serviÃƒÂ§os, combinando
+                                tÃƒÂ©cnicas vanguardistas, equipamentos de alta precisÃƒÂ£o e meu olhar clÃƒÂ­nico para entregar
+                                resultados que nÃƒÂ£o apenas impressionam esteticamente, mas que resistem imaculados ao
+                                teste do tempo.
+                            </p>
+                        </div>
+
+                        
+                        <div class="mt-12 flex flex-wrap items-center justify-between border-y border-stone-200 py-6 reveal-up"
+                            style="transition-delay: 0.5s">
+                            <div class="flex items-center gap-4">
+                                <iconify-icon icon="solar:medal-star-circle-bold-duotone"
+                                    class="text-4xl text-stone-900"></iconify-icon>
+                                <div>
+                                    <span
+                                        class="block text-2xl font-display font-medium text-stone-900 tracking-tight">Anos</span>
+                                    <span class="text-[10px] font-mono uppercase tracking-widest text-stone-400">De
+                                        excelÃƒÂªncia</span>
+                                </div>
+                            </div>
+                            <div class="hidden sm:block w-px h-12 bg-stone-200"></div>
+                            <div class="flex items-center gap-4">
+                                <iconify-icon icon="solar:verified-check-bold-duotone"
+                                    class="text-4xl text-stone-400"></iconify-icon>
+                                <div>
+                                    <span
+                                        class="block text-2xl font-display font-medium text-stone-900 tracking-tight">Qualidade
+                                        premium</span>
+                                    <span class="text-[10px] font-mono uppercase tracking-widest text-stone-400">Em
+                                        todas as Obras
+                                        Entregues</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mt-8 reveal-up" style="transition-delay: 0.7s">
+                            <a href="#contato" class="btn-beam group">
+                                <span class="btn-beam-content shadow-xl px-6 py-3">
+                                    <span class="font-mono text-xs uppercase tracking-widest font-bold">Fale com
+                                        Luan</span>
+                                    <iconify-icon icon="solar:arrow-right-up-linear"
+                                        class="text-lg transition-transform group-hover:translate-x-1 group-hover:-translate-y-1"></iconify-icon>
+                                </span>
+                            </a>
+                        </div>
+                    </div>
+
+                    
+                    <div class="relative flex justify-center lg:justify-end reveal-up" style="transition-delay: 0.6s">
+
+                        
+                        <div
+                            class="relative p-3 rounded-[2rem] glass-panel animate-float w-full max-w-sm lg:max-w-md shadow-2xl border-white/60">
+
+                            
+                            <div class="relative rounded-[1.5rem] overflow-hidden aspect-[4/5] group bg-stone-200">
+                                <img src="assets/images/Luan.png" alt="Luan Santos"
+                                    class="w-full h-full object-cover transition-all duration-1000 group-hover:scale-105 filter grayscale group-hover:grayscale-0">
+
+                                
+                                <div
+                                    class="absolute inset-0 bg-gradient-to-t from-stone-900/90 via-stone-900/20 to-transparent opacity-90 transition-opacity duration-500 group-hover:opacity-75">
+                                </div>
+
+                                <div class="absolute bottom-8 left-8 right-8 z-10">
+                                    <div
+                                        class="inline-flex items-center gap-2 px-3 py-1.5 bg-white/10 backdrop-blur-md rounded-full border border-white/30 mb-4 transition-transform duration-500 group-hover:-translate-y-1">
+                                        <span
+                                            class="w-2 h-2 bg-emerald-400 rounded-full animate-pulse shadow-[0_0_8px_rgba(52,211,153,0.8)]"></span>
+                                        <span
+                                            class="text-[10px] font-mono text-white uppercase tracking-widest font-medium">Fundador
+                                            Absoluto</span>
+                                    </div>
+                                    <h3
+                                        class="text-4xl font-display text-white mb-2 transition-transform duration-500 delay-75 group-hover:-translate-y-1">
+                                        Luan Santos</h3>
+                                    <p
+                                        class="text-stone-300 text-sm font-light flex items-center gap-2 transition-transform duration-500 delay-100 group-hover:-translate-y-1">
+                                        <iconify-icon icon="solar:square-academic-cap-2-bold-duotone"
+                                            class="text-lg"></iconify-icon>
+                                        Especialista em Acabamento
+                                    </p>
+                                </div>
+                            </div>
+
+                            
+                            <div
+                                class="absolute -bottom-6 -left-6 w-24 h-24 bg-white/90 backdrop-blur-2xl border border-white rounded-2xl shadow-xl flex items-center justify-center transform -rotate-12 transition-transform hover:rotate-0 duration-500 z-20">
+                                <iconify-icon icon="solar:shield-star-bold-duotone"
+                                    class="text-5xl text-stone-900 drop-shadow-md"></iconify-icon>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        
+        <section id="especialidades" class="relative z-10 border-b border-stone-300 bg-white/60">
+            <div class="max-w-7xl mx-auto">
+                <div class="p-8 md:p-16 border-b border-stone-300 flex items-center justify-between">
+                    <div>
+                        <h2
+                            class="text-4xl md:text-5xl font-display font-medium tracking-tight text-stone-900 reveal-up">
+                            Materiais & ServiÃƒÂ§os</h2>
+                    </div>
+                </div>
+
+                
+                <div class="grid grid-cols-1 md:grid-cols-3">
+                    <div class="p-8 md:p-12 border-b md:border-b-0 md:border-r border-stone-300 bg-white hover:bg-stone-50 transition-colors reveal-up flashlight-card"
+                        onmousemove="updateFlashlight(event)">
+                        <span
+                            class="text-[10px] font-mono bg-stone-100 text-stone-500 px-2 py-1 rounded inline-block mb-6 uppercase tracking-widest">Grandes
+                            Formatos</span>
+                        <p class="text-7xl font-sans font-medium mb-4 text-stone-900">01</p>
+                        <h3 class="font-sans text-2xl font-bold mb-2">Porcelanatos</h3>
+                        <p class="text-sm text-stone-500 leading-relaxed font-light">
+                            Assentamento preciso de calibres grandes, pisos contÃƒÂ­nuos e paginaÃƒÂ§ÃƒÂ£o
+                            ultra-limpa.<br /><br />Ã¢â‚¬Â¢ Revestimento Principal<br />Ã¢â‚¬Â¢ Pisos e Fachadas
+                        </p>
+                    </div>
+
+                    <div class="p-8 md:p-12 border-b md:border-b-0 md:border-r border-stone-300 bg-white hover:bg-stone-50 transition-colors reveal-up flashlight-card"
+                        onmousemove="updateFlashlight(event)">
+                        <span
+                            class="text-[10px] font-mono bg-stone-100 text-stone-500 px-2 py-1 rounded inline-block mb-6 uppercase tracking-widest">Cortes
+                            Naturais</span>
+                        <p class="text-7xl font-display font-medium mb-4 text-stone-900">02</p>
+                        <h3 class="font-display text-2xl font-bold mb-2">Pedras Nobres</h3>
+                        <p class="text-sm text-stone-500 leading-relaxed font-light">
+                            Arte em mÃƒÂ¡rmores, granitos e pedras exÃƒÂ³ticas para uso arquitetÃƒÂ´nico de alto
+                            desempenho.<br /><br />Ã¢â‚¬Â¢ Tampos e Bordas<br />Ã¢â‚¬Â¢ Design OrgÃƒÂ¢nico
+                        </p>
+                    </div>
+
+                    <div class="p-8 md:p-12 bg-white hover:bg-stone-50 transition-colors reveal-up flashlight-card"
+                        onmousemove="updateFlashlight(event)">
+                        <span
+                            class="text-[10px] font-mono bg-stone-100 text-stone-500 px-2 py-1 rounded inline-block mb-6 uppercase tracking-widest">Detalhes
+                            Minuciosos</span>
+                        <p class="text-7xl font-mono font-medium mb-4 text-stone-900">03</p>
+                        <h3 class="font-mono text-2xl font-bold mb-2">Pastilhas & Mosaicos</h3>
+                        <p class="text-sm text-stone-500 leading-relaxed font-light">
+                            AplicaÃƒÂ§ÃƒÂ£o de revestimentos menores com simetria mÃƒÂ©trica e rejunte homogÃƒÂªneo
+                            epÃƒÂ³xi.<br /><br />Ã¢â‚¬Â¢ Piscinas<br />Ã¢â‚¬Â¢ ÃƒÂreas de DecoraÃƒÂ§ÃƒÂ£o
+                        </p>
+                    </div>
+                </div>
+
+
+            </div>
+        </section>
+
+        
+        <section id="galeria" class="py-24 border-b border-stone-300 bg-[#EAEAE5]/40 relative z-10">
+            <div class="max-w-7xl mx-auto px-6 lg:px-12">
+
+                
+                <div class="mb-16 flex flex-col md:flex-row md:items-end justify-between gap-6 reveal-up">
+                    <div>
+                        <span class="text-xs font-mono uppercase tracking-widest text-stone-500 block mb-3">03 //
+                            Ambientes</span>
+                        <h2 class="text-4xl md:text-5xl font-display font-bold tracking-tight text-stone-900">
+                            Transformando<br>EspaÃƒÂ§os</h2>
+                    </div>
+                    <div class="flex gap-4">
+                        <span class="w-3 h-3 bg-stone-900 rounded-full"></span>
+                        <span class="w-3 h-3 bg-white border border-stone-400 rounded-full"></span>
+                        <span class="w-3 h-3 bg-stone-300 rounded-full"></span>
+                    </div>
+                </div>
+
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+                    
+                    <div
+                        class="bg-white rounded-3xl p-4 border border-stone-200 flex flex-col gap-4 reveal-up hover:-translate-y-2 hover:shadow-[0_20px_40px_-15px_rgba(0,0,0,0.1)] transition-all duration-500 group cursor-pointer overflow-hidden relative">
+                        
+                        <div class="relative w-full h-80 rounded-[1.5rem] overflow-hidden bg-stone-100">
+                            <img src="https://images.unsplash.com/photo-1620626011761-996317b8d101?q=80&w=1000&auto=format&fit=crop"
+                                alt="Banheiros Master"
+                                class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110">
+                            
+                            <div
+                                class="absolute inset-0 bg-stone-900/5 transition-colors duration-500 group-hover:bg-transparent">
+                            </div>
+
+                            
+                            <div
+                                class="absolute top-4 right-4 bg-white/90 backdrop-blur-sm px-3 py-1.5 rounded-full shadow-lg flex items-center gap-2 transform translate-y-[-150%] opacity-0 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-500">
+                                <span class="w-1.5 h-1.5 rounded-full bg-stone-900 animate-pulse"></span>
+                                <span
+                                    class="text-[10px] font-mono font-bold uppercase tracking-widest text-stone-900">Banheiros</span>
+                            </div>
+                        </div>
+
+                        
+                        <div class="flex flex-col justify-between flex-1 px-3 pb-2 pt-2">
+                            <div>
+                                <h3 class="text-xl font-display font-medium text-stone-900 mb-2">Banheiros de Luxo</h3>
+                                <p class="text-sm font-light text-stone-500 line-clamp-2">Assentamento liso de mÃƒÂ¡rmore e
+                                    esquadria embutida para pias, banheiras e nichos imaculados.</p>
+                            </div>
+
+                            <div class="mt-6 flex items-center justify-between border-t border-stone-100 pt-4">
+                                <span
+                                    class="text-[10px] font-mono uppercase font-bold tracking-widest text-stone-400">ÃƒÂreas
+                                    ÃƒÅ¡midas</span>
+                                <iconify-icon icon="solar:bed-linear"
+                                    class="text-xl text-stone-400 group-hover:text-stone-900 group-hover:translate-x-1 group-hover:-translate-y-1 transition-all"></iconify-icon>
+                            </div>
+                        </div>
+                    </div>
+
+                    
+                    <div class="bg-[#131315] text-white rounded-3xl p-4 flex flex-col gap-4 reveal-up hover:-translate-y-2 hover:shadow-2xl transition-all duration-500 group cursor-pointer overflow-hidden relative"
+                        style="transition-delay: 0.1s">
+                        
+                        <div class="absolute inset-0 opacity-10 pointer-events-none"
+                            style="background-image: radial-gradient(#fff 1px, transparent 1px); background-size: 20px 20px;">
+                        </div>
+
+                        
+                        <div class="relative w-full h-80 rounded-[1.5rem] overflow-hidden bg-stone-800 z-10">
+                            <img src="https://images.unsplash.com/photo-1600607686527-6fb886090705?q=80&w=1000&auto=format&fit=crop"
+                                alt="Salas e Livings"
+                                class="w-full h-full object-cover grayscale transition-all duration-1000 group-hover:scale-110 group-hover:grayscale-0">
+                            <div
+                                class="absolute inset-0 bg-stone-900/20 group-hover:bg-transparent transition-colors duration-500">
+                            </div>
+                        </div>
+
+                        
+                        <div class="flex flex-col justify-between flex-1 px-3 pb-2 pt-2 z-10">
+                            <div>
+                                <h3 class="text-xl font-display font-medium text-white mb-2">Salas & Livings</h3>
+                                <p class="text-sm font-light text-stone-400 line-clamp-2">Continuidade visual com
+                                    revestimentos de grande formato, criando espaÃƒÂ§os imensos e iluminados.</p>
+                            </div>
+
+                            <div class="mt-6 flex items-center justify-between border-t border-stone-800 pt-4">
+                                <span
+                                    class="text-[10px] font-mono uppercase font-bold tracking-widest text-stone-500">Porcelanatos
+                                    Gigantes</span>
+                                <div
+                                    class="w-8 h-8 rounded-full bg-stone-800 flex items-center justify-center group-hover:bg-white group-hover:text-black transition-colors">
+                                    <iconify-icon icon="solar:gallery-bold-duotone" class="text-lg"></iconify-icon>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    
+                    <div class="bg-white rounded-3xl p-4 border border-stone-200 flex flex-col gap-4 reveal-up hover:-translate-y-2 hover:shadow-[0_20px_40px_-15px_rgba(0,0,0,0.1)] transition-all duration-500 group cursor-pointer overflow-hidden relative"
+                        style="transition-delay: 0.2s">
+                        
+                        <div class="relative w-full h-80 rounded-[1.5rem] overflow-hidden bg-stone-100">
+                            <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=1000&auto=format&fit=crop"
+                                alt="Piscinas"
+                                class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110">
+                            <div
+                                class="absolute inset-0 bg-gradient-to-t from-stone-900/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                            </div>
+
+                            
+                            <div
+                                class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                                <div
+                                    class="w-16 h-16 bg-white/20 backdrop-blur-md rounded-full flex items-center justify-center text-white border border-white/40 shadow-xl group-hover:scale-110 transition-transform duration-300">
+                                    <iconify-icon icon="solar:water-bold-duotone" class="text-2xl"></iconify-icon>
+                                </div>
+                            </div>
+                        </div>
+
+                        
+                        <div class="flex flex-col justify-between flex-1 px-3 pb-2 pt-2">
+                            <div>
+                                <h3 class="text-xl font-display font-medium text-stone-900 mb-2">Fachadas & Piscinas
+                                </h3>
+                                <p class="text-sm font-light text-stone-500 line-clamp-2">ImpermeabilizaÃƒÂ§ÃƒÂ£o extrema e
+                                    uso de pedras atÃƒÂ©rmicas e pastilhas para ÃƒÂ¡reas de lazer.</p>
+                            </div>
+
+                            <div class="mt-6 flex items-center justify-between border-t border-stone-100 pt-4">
+                                <span
+                                    class="text-[10px] font-mono uppercase font-bold tracking-widest text-stone-400">Design
+                                    Externo</span>
+                                <iconify-icon icon="solar:swimming-linear"
+                                    class="text-xl text-stone-300 group-hover:text-stone-900 transition-colors"></iconify-icon>
+                            </div>
+                        </div>
+                    </div>
+
+                    
+                    <div
+                        class="bg-white rounded-3xl p-4 border border-stone-200 flex flex-col gap-4 reveal-up hover:-translate-y-2 hover:shadow-[0_20px_40px_-15px_rgba(0,0,0,0.1)] transition-all duration-500 group cursor-pointer overflow-hidden relative">
+                        
+                        <div class="relative w-full h-80 rounded-[1.5rem] overflow-hidden bg-stone-100">
+                            <img src="assets/images/cozinha_gourmet.png"
+                                alt="Cozinhas Gourmet"
+                                class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110">
+                            <div
+                                class="absolute inset-0 bg-stone-900/5 transition-colors duration-500 group-hover:bg-transparent">
+                            </div>
+
+                            <div
+                                class="absolute top-4 right-4 bg-white/90 backdrop-blur-sm px-3 py-1.5 rounded-full shadow-lg flex items-center gap-2 transform translate-y-[-150%] opacity-0 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-500">
+                                <span class="w-1.5 h-1.5 rounded-full bg-orange-400 animate-pulse"></span>
+                                <span
+                                    class="text-[10px] font-mono font-bold uppercase tracking-widest text-stone-900">ÃƒÂreas
+                                    Integradas</span>
+                            </div>
+                        </div>
+
+                        <div class="flex flex-col justify-between flex-1 px-3 pb-2 pt-2">
+                            <div>
+                                <h3 class="text-xl font-display font-medium text-stone-900 mb-2">Cozinhas Gourmet</h3>
+                                <p class="text-sm font-light text-stone-500 line-clamp-2">Bancadas monolÃƒÂ­ticas
+                                    esculpidas e backsplashes precisos onde funcionalidade encontra a arte.</p>
+                            </div>
+
+                            <div class="mt-6 flex items-center justify-between border-t border-stone-100 pt-4">
+                                <span
+                                    class="text-[10px] font-mono uppercase font-bold tracking-widest text-stone-400">Design
+                                    MonolÃƒÂ­tico</span>
+                                <iconify-icon icon="solar:chef-hat-bold-duotone"
+                                    class="text-xl text-stone-400 group-hover:text-orange-500 group-hover:rotate-12 transition-all"></iconify-icon>
+                            </div>
+                        </div>
+                    </div>
+
+                    
+                    <div class="bg-[#131315] text-white rounded-3xl p-4 flex flex-col gap-4 reveal-up hover:-translate-y-2 hover:shadow-2xl transition-all duration-500 group cursor-pointer overflow-hidden relative"
+                        style="transition-delay: 0.1s">
+                        <div class="absolute inset-0 opacity-10 pointer-events-none"
+                            style="background-image: radial-gradient(#fff 1px, transparent 1px); background-size: 20px 20px;">
+                        </div>
+
+                        <div class="relative w-full h-80 rounded-[1.5rem] overflow-hidden bg-stone-800 z-10">
+                            <img src="assets/images/edicula.png" alt="Churrasqueiras e EdÃƒÂ­culas"
+                                class="w-full h-full object-cover grayscale transition-all duration-1000 group-hover:scale-110 group-hover:grayscale-0">
+                            <div
+                                class="absolute inset-0 bg-stone-900/20 group-hover:bg-transparent transition-colors duration-500">
+                            </div>
+                        </div>
+
+                        <div class="flex flex-col justify-between flex-1 px-3 pb-2 pt-2 z-10">
+                            <div>
+                                <h3 class="text-xl font-display font-medium text-white mb-2">Churrasqueiras & EdÃƒÂ­culas
+                                </h3>
+                                <p class="text-sm font-light text-stone-400 line-clamp-2">Lareiras, fornos e ÃƒÂ¡reas
+                                    gourmet feitas de tijolinho rÃƒÂºstico e pedras naturais precisas.</p>
+                            </div>
+
+                            <div class="mt-6 flex items-center justify-between border-t border-stone-800 pt-4">
+                                <span
+                                    class="text-[10px] font-mono uppercase font-bold tracking-widest text-stone-500">ÃƒÂreas
+                                    de
+                                    ConfraternizaÃƒÂ§ÃƒÂ£o</span>
+                                <div
+                                    class="w-8 h-8 rounded-full bg-stone-800 flex items-center justify-center group-hover:bg-white group-hover:text-black transition-colors">
+                                    <iconify-icon icon="solar:fire-bold-duotone" class="text-lg"></iconify-icon>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    
+                    <div class="bg-white rounded-3xl p-4 border border-stone-200 flex flex-col gap-4 reveal-up hover:-translate-y-2 hover:shadow-[0_20px_40px_-15px_rgba(0,0,0,0.1)] transition-all duration-500 group cursor-pointer overflow-hidden relative"
+                        style="transition-delay: 0.2s">
+                        <div class="relative w-full h-80 rounded-[1.5rem] overflow-hidden bg-stone-100">
+                            <img src="https://images.unsplash.com/photo-1600573472591-ee6b68d14c68?q=80&w=1000&auto=format&fit=crop"
+                                alt="Varandas e Sacadas"
+                                class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110">
+                            <div
+                                class="absolute inset-0 bg-gradient-to-t from-stone-900/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                            </div>
+
+                            <div
+                                class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                                <div
+                                    class="w-16 h-16 bg-white/20 backdrop-blur-md rounded-full flex items-center justify-center text-white border border-white/40 shadow-xl group-hover:scale-110 transition-transform duration-300">
+                                    <iconify-icon icon="solar:cloud-sun-bold-duotone" class="text-2xl"></iconify-icon>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="flex flex-col justify-between flex-1 px-3 pb-2 pt-2">
+                            <div>
+                                <h3 class="text-xl font-display font-medium text-stone-900 mb-2">Varandas & Sacadas</h3>
+                                <p class="text-sm font-light text-stone-500 line-clamp-2">Nivelamento magistral com
+                                    integraÃƒÂ§ÃƒÂ£o perfeita entre a sua sala de estar e a ÃƒÂ¡rea externa.</p>
+                            </div>
+
+                            <div class="mt-6 flex items-center justify-between border-t border-stone-100 pt-4">
+                                <span
+                                    class="text-[10px] font-mono uppercase font-bold tracking-widest text-stone-400">TransiÃƒÂ§ÃƒÂ£o
+                                    Fluida</span>
+                                <iconify-icon icon="solar:ruler-angular-bold-duotone"
+                                    class="text-xl text-stone-300 group-hover:text-stone-900 transition-colors"></iconify-icon>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+
+
+
+
+
+        
+        <footer id="contato" class="relative bg-[#131315] text-white pt-24 pb-8 px-8 md:px-16 overflow-hidden z-20">
+            
+            <div class="absolute inset-0 opacity-[0.03] pointer-events-none"
+                style="background-image: radial-gradient(#fff 1px, transparent 1px); background-size: 32px 32px;">
+            </div>
+
+            
+            <div
+                class="container mx-auto max-w-7xl relative z-10 border-b border-white/10 pb-16 mb-16 flex flex-col md:flex-row items-start md:items-end justify-between gap-12">
+                <div class="max-w-2xl reveal-up">
+                    <span class="text-xs font-mono uppercase tracking-[0.2em] text-stone-500 block mb-6">Inicie seu
+                        Projeto</span>
+                    <h2 class="text-5xl md:text-7xl font-display font-medium tracking-tighter text-white leading-[1.1]">
+                        Transformando rocha bruta em <span class="text-stone-500 italic">arte viva.</span>
+                    </h2>
+                </div>
+
+                <div class="reveal-up" style="transition-delay: 0.2s">
+                    <a href="#"
+                        class="group relative inline-flex items-center justify-center w-40 h-40 bg-white text-stone-900 rounded-full overflow-hidden hover:scale-105 transition-transform duration-500">
+                        <span
+                            class="absolute inset-0 bg-stone-200 translate-y-full group-hover:translate-y-0 transition-transform duration-500 ease-out rounded-full"></span>
+                        <div class="relative z-10 flex flex-col items-center gap-2">
+                            <span class="font-mono text-xs uppercase font-bold tracking-widest text-center">Falar
+                                com<br>Especialista</span>
+                            <iconify-icon icon="solar:arrow-right-up-linear"
+                                class="text-xl group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform duration-300"></iconify-icon>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            
+            <div class="container mx-auto max-w-7xl relative z-10 flex flex-col md:flex-row justify-between items-start gap-12 reveal-up"
+                style="transition-delay: 0.3s">
+                
+                <div class="flex flex-col gap-6 max-w-sm">
+                    <div class="text-3xl font-display font-bold tracking-tighter mix-blend-difference">
+                        <span class="text-white">Luan</span><span class="text-stone-500"> Santos</span>
+                    </div>
+                    <p class="text-sm font-light text-stone-400 leading-relaxed">
+                        Especialistas em assentamento de porcelanatos de grandes formatos e pedras naturais de altÃƒÂ­ssimo
+                        padrÃƒÂ£o.
+                    </p>
+                </div>
+
+                
+                <div class="grid grid-cols-2 md:grid-cols-3 gap-12 md:gap-24">
+                    <div class="flex flex-col gap-6">
+                        <h4 class="text-xs font-mono uppercase tracking-widest text-stone-600 font-bold">Menu</h4>
+                        <ul class="flex flex-col gap-4 text-sm font-light text-stone-400">
+                            <li><a href="#"
+                                    class="hover:text-white transition-colors flex items-center gap-2 group"><span
+                                        class="w-0 h-[1px] bg-white transition-all duration-300 group-hover:w-4"></span>Sobre
+                                    NÃƒÂ³s</a></li>
+                            <li><a href="#"
+                                    class="hover:text-white transition-colors flex items-center gap-2 group"><span
+                                        class="w-0 h-[1px] bg-white transition-all duration-300 group-hover:w-4"></span>Especialidades</a>
+                            </li>
+                            <li><a href="#galeria"
+                                    class="hover:text-white transition-colors flex items-center gap-2 group"><span
+                                        class="w-0 h-[1px] bg-white transition-all duration-300 group-hover:w-4"></span>Ambientes</a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="flex flex-col gap-6">
+                        <h4 class="text-xs font-mono uppercase tracking-widest text-stone-600 font-bold">Contato</h4>
+                        <ul class="flex flex-col gap-4 text-sm font-light text-stone-400">
+                            <li><a href="#"
+                                    class="hover:text-white transition-colors flex items-center gap-2"><iconify-icon
+                                        icon="ic:baseline-whatsapp"></iconify-icon> WhatsApp</a></li>
+                            <li><a href="#"
+                                    class="hover:text-white transition-colors flex items-center gap-2"><iconify-icon
+                                        icon="mdi:instagram"></iconify-icon> Instagram</a></li>
+                            <li><a href="#"
+                                    class="hover:text-white transition-colors flex items-center gap-2"><iconify-icon
+                                        icon="mdi:email-outline"></iconify-icon> E-mail</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="container mx-auto max-w-7xl pt-16 mt-16 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6 text-xs font-mono text-stone-600 uppercase tracking-widest reveal-up"
+                style="transition-delay: 0.4s">
+                <p>&copy; 2026 Luan Santos. Todos os direitos reservados.</p>
+                <button class="hover:text-white transition-colors flex items-center gap-2 group">
+                    Back to Top
+                    <iconify-icon icon="solar:round-arrow-up-linear"
+                        class="text-lg group-hover:-translate-y-1 transition-transform"></iconify-icon>
+                </button>
+            </div>
+        </footer>
+
+    </div>
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
+
