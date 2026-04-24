@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html class="scroll-smooth" lang="en">
 
 <head>
@@ -39,7 +39,8 @@
                         'spin-slow': 'spin 8s linear infinite',
                         'shimmer': 'shimmer 2s linear infinite',
                         'marquee': 'marquee 30s linear infinite',
-                        'float': 'float 8s ease-in-out infinite'
+                        'float': 'float 8s ease-in-out infinite',
+                        'blink-slow': 'blink 4s ease-in-out infinite'
                     },
                     keyframes: {
                         shimmer: {
@@ -53,6 +54,10 @@
                         float: {
                             '0%, 100%': { transform: 'translateY(0)' },
                             '50%': { transform: 'translateY(-15px)' }
+                        },
+                        blink: {
+                            '0%, 100%': { color: 'transparent' },
+                            '50%': { color: '#1c1917' }
                         }
                     }
                 }
@@ -118,10 +123,6 @@
                     <a href="#galeria" class="hover:text-stone-900 focus:text-stone-900 transition-colors">Ambientes</a>
                 </nav>
                 <div class="flex items-center gap-4">
-                    <button
-                        class="md:hidden w-10 h-10 flex items-center justify-center border border-stone-300 rounded-full hover:bg-stone-50 transition-colors">
-                        <iconify-icon icon="solar:menu-dots-bold-duotone" class="text-xl"></iconify-icon>
-                    </button>
                     <a href="#contato" class="btn-beam hidden md:flex inline-block">
                         <span class="btn-beam-content text-xs font-mono uppercase tracking-widest px-6 py-2">
                             Contato <iconify-icon icon="solar:arrow-right-linear" class="text-sm"></iconify-icon>
@@ -160,13 +161,13 @@
 
 
                 <h1
-                    class="text-6xl md:text-[10rem] leading-none font-display font-bold tracking-tighter mb-8 flex flex-col md:flex-row items-center justify-center text-clip-anim active">
+                    class="text-[clamp(4rem,18vw,6rem)] md:text-[10rem] leading-none font-display font-bold tracking-tighter mb-8 flex flex-col md:flex-row items-center justify-center text-clip-anim active">
                     <span style="transition-delay: 0.1s">
                         <span class="text-stone-900 mix-blend-darken inline-block">ALTO</span>
                     </span>
                     <span style="transition-delay: 0.3s">
                         <span
-                            class="transparent-lettering hover:text-stone-900 transition-colors duration-500 cursor-default px-2 inline-block">PADRÃO.</span>
+                            class="transparent-lettering hover:text-stone-900 transition-colors duration-500 cursor-default px-0 md:px-2 inline-block animate-blink-slow">PADRÃO.</span>
                     </span>
                 </h1>
 
@@ -182,16 +183,16 @@
                 <div class="flex flex-col md:flex-row items-center justify-center gap-6 reveal-up"
                     style="transition-delay: 0.8s">
 
-                    <button class="btn-beam group">
+                    <a href="https://www.instagram.com/designerpedras_/" target="_blank" class="btn-beam group">
                         <span class="btn-beam-content shadow-xl px-8 py-4">
                             <span class="font-mono text-xs uppercase tracking-widest font-bold">Ver Portfólio</span>
                             <iconify-icon icon="solar:arrow-right-linear"
                                 class="text-lg transition-transform group-hover:translate-x-1"></iconify-icon>
                         </span>
-                    </button>
+                    </a>
 
 
-                    <a href="#components"
+                    <a href="https://wa.me/554198408781"
                         class="text-xs font-mono uppercase tracking-widest text-stone-700 hover:text-stone-900 transition-colors border-b border-stone-400 hover:border-stone-900 pb-1">
                         Fazer Orçamento
                     </a>
@@ -292,7 +293,7 @@
                         </div>
 
                         <div class="mt-8 reveal-up" style="transition-delay: 0.7s">
-                            <a href="#contato" class="btn-beam group">
+                            <a href="https://wa.me/554198408781" class="btn-beam group">
                                 <span class="btn-beam-content shadow-xl px-6 py-3">
                                     <span class="font-mono text-xs uppercase tracking-widest font-bold">Fale com
                                         Luan</span>
@@ -694,7 +695,7 @@
                 </div>
 
                 <div class="reveal-up" style="transition-delay: 0.2s">
-                    <a href="#"
+                    <a href="https://wa.me/554198408781"
                         class="group relative inline-flex items-center justify-center w-40 h-40 bg-white text-stone-900 rounded-full overflow-hidden hover:scale-105 transition-transform duration-500">
                         <span
                             class="absolute inset-0 bg-stone-200 translate-y-full group-hover:translate-y-0 transition-transform duration-500 ease-out rounded-full"></span>
@@ -731,13 +732,13 @@
                     <div class="flex flex-col gap-6">
                         <h4 class="text-xs font-mono uppercase tracking-widest text-stone-600 font-bold">Contato</h4>
                         <ul class="flex flex-col gap-4 text-sm font-light text-stone-400">
-                            <li><a href="#"
+                            <li><a href="https://wa.me/554198408781"
                                     class="hover:text-white transition-colors flex items-center gap-2"><iconify-icon
                                         icon="ic:baseline-whatsapp"></iconify-icon> WhatsApp</a></li>
-                            <li><a href="#"
+                            <li><a href="https://www.instagram.com/designerpedras_/"
                                     class="hover:text-white transition-colors flex items-center gap-2"><iconify-icon
                                         icon="mdi:instagram"></iconify-icon> Instagram</a></li>
-                            <li><a href="#"
+                            <li><a href="mailto:designerpedras@gmail.com"
                                     class="hover:text-white transition-colors flex items-center gap-2"><iconify-icon
                                         icon="mdi:email-outline"></iconify-icon> E-mail</a></li>
                         </ul>
